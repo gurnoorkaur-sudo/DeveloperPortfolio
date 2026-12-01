@@ -1,55 +1,41 @@
 # 🌟 My Developer Ecosystem Portfolio
 
-## 👩‍💻 About Me
+👩‍💻 **Student:** Gurnoor Kaur  
+🎓 **Program:** BCA (Artificial Intelligence & Data Science) — K.R. Mangalam University  
+🆔 **Roll No:** `2601060069`  
 
-Hello! My name is **Gurnoor Kaur**.
+### 🔗 Connect With Me
+- 🐙 **GitHub:** [Gurnoor Kaur](https://github.com/gurnoorkaur-sudo)
+- 💼 **LinkedIn:** [Gurnoor Kaur](https://www.linkedin.com/in/gurnoor-kaur-7b21162ba/)
 
-I am a student learning the fundamentals of software development. This repository is my Beginner Developer Ecosystem Portfolio, created as part of my semester capstone project.
+---
 
-It showcases the practical work, tools and technical skills I developed during my laboratory sessions.
+## 🚀 Overview
+Welcome to my **DeveloperPortfolio** repository! This capstone project brings together my Semester 1 hands-on coursework across **Linux system administration**, **Bash shell automation**, **REST API integration**, **Git/GitHub version control**, and **career portfolio documentation**.
 
-## 📁 What You Will Find Here
+---
 
-### 1. Linux – CO1 🐧
-Basic Linux commands, system details, directory operations and terminal outputs.
+## 📂 Repository Structure
 
-### 2. Shell Scripting – CO2 💻
-Bash automation programs demonstrating different shell scripting concepts.
+| Folder | Focus Area | Key Contents |
+| :--- | :--- | :--- |
+| 🐧 **[`Linux/`](./Linux)** | Linux Commands & System Docs | `system_info.txt`, `system_profile.txt`, command documentation |
+| ⚙️ **[`ShellScripts/`](./ShellScripts)** | Bash Scripting & Automation | `hello.sh`, `sysinfo.sh` with command substitution |
+| 🌐 **[`API/`](./API)** | REST API & Data Extraction | `fetch_github.py`, `github_response.json` |
+| 📄 **[`Portfolio/`](./Portfolio)** | Resume & Career Roadmap | `resume.md`, `roadmap.md` |
+| 📸 **[`Screenshots/`](./Screenshots)** | Profile & Lab Verification | LinkedIn & GitHub profile verification screenshots |
 
-### 3. API and Python – CO3 🔗
-Python API interactions, response handling and JSON data storage.
+---
 
-### 4. Professional Portfolio – CO4 🚀
-Professional resume, learning roadmap, LinkedIn profile and GitHub profile.
+## 🛠️ Tech Stack & Tools
+* 🖥️ **OS & Command Line:** Ubuntu Linux (WSL), Bash Shell Scripting
+* 🐍 **Programming & Data:** Python, REST APIs, JSON
+* 🔧 **Version Control & Docs:** Git, GitHub, Markdown, VS Code
 
-### 5. Screenshots – Supporting Evidence 📸
-Screenshots of practical work, command executions, scripts and API interactions.
+---
 
-## 🛠️ Skills Developed
-- Linux Commands
-- Bash Scripting
-- Python Programming
-- Git and GitHub
-- API Interaction
-- JSON Handling
-- Markdown Documentation
-
-## 📂 Project Structure
-- **Linux/** – Linux commands and system documentation.
-- **ShellScripts/** – Bash automation scripts.
-- **API/** – Python programs and API response files.
-- **Portfolio/** – Resume, learning roadmap and professional profiles.
-- **Screenshots/** – Supporting screenshots of practical work.
-
-## 🌐 Connect With Me
-
-- **GitHub:** [Gurnoor Kaur](https://github.com/gurnoorkaur-sudo)
-- **LinkedIn:** [Gurnoor Kaur](https://www.linkedin.com/in/gurnoor-kaur-7b21162ba/)
-
-## 🏁 Conclusion
-
-This project has helped me understand essential developer tools and improve my technical and practical knowledge. It represents my learning journey and the skills I developed throughout the semester.
-
-**Thank you for visiting my portfolio!** 
-
-⭐ *Learn, Build, Grow.*
+## ✨ Highlights
+* ✅ Practiced core Linux filesystem navigation, permissions, and system diagnostics.
+* ✅ Built executable Bash scripts using shebangs (`#!/bin/bash`) and live command substitutions.
+* ✅ Fetched and structured live GitHub user data via Python REST API requests.
+* ✅ Documented every module with clean Markdown guides and visual verification screenshots.
