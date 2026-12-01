@@ -4,12 +4,12 @@ K.R. Mangalam University | BCA (AI & DS) | CSE103 – CS Fundamentals Lab
 
 - **Student:** GURNOOR KAUR
 - **Roll No:** 2601060069
-- **Email:** 2601060069@krmu.edu.in
+- **Email:** 2601060069@krmu.edu.in | **DeveloperPortfolio:** https://github.com/gurnoorkaur-sudo/DeveloperPortfolio
 - **GitHub:** https://github.com/gurnoorkaur-sudo
 - **LinkedIn:** https://www.linkedin.com/in/gurnoor-kaur-7b21162ba/
 
 ## Aim
-To create a realistic six-semester learning roadmap, identify a preferred specialisation, set measurable learning targets, and maintain the roadmap in my `DeveloperPortfolio` GitHub repository.
+To create a realistic six-semester learning roadmap, identify a preferred specialisation, set measurable learning targets, and maintain the roadmap in my DeveloperPortfolio GitHub repository (https://github.com/gurnoorkaur-sudo/DeveloperPortfolio).
 
 ## 1. Starting Point: Current Skill Assessment
 Scale: `1 = No knowledge` | `2 = Beginner` | `3 = Intermediate` | `4 = Advanced`
@@ -36,7 +36,7 @@ I am pursuing BCA (AI & DS) and enjoy finding patterns in data. Python is a lang
 ### Semester 1 — Foundations (Current)
 - **Subjects:** Programming Fundamentals, Mathematics, Computer Fundamentals, English, and CS Fundamentals Lab (CSE103). Confirm names against the official Semester 1 syllabus.
 - **Core skills:** Python basics, Linux terminal commands, Bash scripting, Git/GitHub, and binary number systems.
-- **Projects/practice:** `DeveloperPortfolio` capstone, CSE103 lab portfolio and GitHub profile README.
+- **Projects/practice:** `DeveloperPortfolio` capstone (https://github.com/gurnoorkaur-sudo/DeveloperPortfolio), CSE103 lab portfolio and GitHub profile README.
 - **Certification target:** Prepare for the HackerRank Python (Basic) skill certification before Semester 2.
 - **Practice platforms:** HackerRank (aim for 30 or more beginner problems) and freeCodeCamp introductory lessons.
 - **Weekly habit:** Spend 2–3 hours each week on self-study beyond scheduled lab hours.
@@ -98,5 +98,4 @@ I am pursuing BCA (AI & DS) and enjoy finding patterns in data. Python is a lang
 ## 5. Review and Progress Tracking
 I will review this roadmap at the end of each semester and update the skills, projects and learning targets based on my actual progress and university coursework. Certification and platform targets are planned goals; I will list them as completed only after earning or completing them.
 
-**Repository:** https://github.com/gurnoorkaur-sudo
-
+**Repository:** https://github.com/gurnoorkaur-sudo/DeveloperPortfolio
