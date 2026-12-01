@@ -5,12 +5,12 @@ This section contains my practical work on Bash shell scripting and task automat
 
 ## Scripts & Concepts Practised
 * Writing executable `.sh` scripts using a `#!/bin/bash` shebang and `chmod +x`
-* Using variables, command substitution, and conditional/loop structures
-* Automating system checks, information collection, and file/backup tasks
+* Using `echo` statements and command substitution (`$(date)`, `$(whoami)`, `$(pwd)`)
+* Automating basic output and system information collection
 
 ## Files Included
-* `sysinfo.sh` – Collects and displays system and environment details.
-* `backup.sh` – Automates file/directory backup operations.
+* `hello.sh` – Prints a personalized welcome message and Bash scripting introduction.
+* `sysinfo.sh` – Displays student details along with live system date/time, current user, and working directory.
 
 ## Conclusion
-Through this practical work, I learned how to write, permission, run, and debug Bash scripts to automate routine command-line tasks efficiently.
+Through this practical work, I learned how to write, permission, run, and verify Bash shell scripts in a Linux environment.
