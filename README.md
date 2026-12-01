@@ -1,5 +1,4 @@
-# DeveloperPortfolio
-
+# My Developer Ecosystem Portfolio
 ## About Me
 Hello! My name is **Gurnoor Kaur**.
 
@@ -21,6 +20,9 @@ This section demonstrates how Python interacts with APIs and how responses are c
 ### 4. Professional Portfolio – CO4
 This section includes my professional resume, personal learning roadmap, LinkedIn profile and GitHub profile.
 
+### 5. Screenshots – Supporting Evidence
+This section contains screenshots of my practical work, command executions, shell scripts, API interactions and portfolio activities. These screenshots provide visual evidence of the tasks completed throughout the semester.
+
 ## Skills Developed
 - Linux Commands
 - Bash Scripting
@@ -35,10 +37,7 @@ This section includes my professional resume, personal learning roadmap, LinkedI
 - **ShellScripts/** – Bash automation scripts.
 - **API/** – Python programs and API response files.
 - **Portfolio/** – Resume, learning roadmap and professional profiles.
-- **Screenshots/** – Supporting screenshots of practical work.
-
-## Project Evidence
-The Screenshots folder contains visual evidence of my practical work completed throughout the semester.
+- **Screenshots/** – Supporting screenshots of all practical work.
 
 ## Conclusion
 Working on this project has helped me understand essential developer tools and improve my technical and practical knowledge. It represents my learning journey and the skills I have developed during this semester.
