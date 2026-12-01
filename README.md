@@ -10,13 +10,13 @@
 - **💼 LinkedIn:** [Gurnoor Kaur](https://www.linkedin.com/in/gurnoor-kaur-7b21162ba/)
 
 ## 🚀 Overview
-Welcome to my `DeveloperPortfolio` repository! This capstone project brings together my Semester 1 hands-on coursework across Linux system administration, Bash shell automation, REST API integration, Git/GitHub version control, career portfolio documentation, profile and lab verification screenshots, and a GitHub Pages web presentation.
+Welcome to my `DeveloperPortfolio` repository! This capstone project brings together my Semester 1 hands-on coursework across Linux system administration, Bash shell automation, REST API integration, Git/GitHub version control, career portfolio documentation, profile and lab verification screenshots, and a live portfolio web page (`index.html`) deployed via GitHub Pages.
 
 ## 📂 Repository Structure
 
 | Folder / File | Focus Area | Key Contents |
 | :--- | :--- | :--- |
-| `index.html` | GitHub Pages Portfolio Site | Web presentation of profile, skills, projects, and roadmap |
+| `index.html` | GitHub Pages Portfolio Site | Live web presentation of profile, skills, modules, and links |
 | `.gitignore` | Repository Hygiene | Ignores `__pycache__/`, `*.pyc`, `.env`, and `.DS_Store` |
 | `🐧 Linux/` | Linux Commands & System Doc | `commands_output.txt`, `system_profile.txt`, `README.md` |
 | `⚙️ ShellScripts/` | Bash Scripting & Automation | `sysinfo.sh`, `README.md` |
@@ -34,4 +34,4 @@ Welcome to my `DeveloperPortfolio` repository! This capstone project brings toge
 - ✅ Built executable Bash automation (`sysinfo.sh`) and documented shell script workflows.
 - ✅ Fetched live GitHub data via Python (`fetch_github.py`), saved JSON output (`github_response.json`), and summarized findings (`api_summary.md`).
 - ✅ Added `Resume.pdf` and `LEARNING_ROADMAP.md` for **Data Science and AI/ML**.
-- ✅ Organized profile and lab verification screenshots in `Screenshots/` and configured `.gitignore` for clean version control.
+- ✅ Organized profile and lab verification screenshots in `Screenshots/`, configured `.gitignore`, and published `index.html` via GitHub Pages.
