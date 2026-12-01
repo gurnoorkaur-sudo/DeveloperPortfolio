@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gurnoor Kaur | DeveloperPortfolio</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --border: rgba(148, 163, 184, 0.2);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      margin-bottom: 0.75rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 0.6rem 1rem;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.04);
+      transition: all 0.2s ease;
+    }
+
+    .btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #082f49;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+
+    .btn-primary:hover {
+      color: #082f49;
+      opacity: 0.92;
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+      color: var(--accent);
+    }
+
+    p {
+      color: var(--muted);
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 0.5rem;
+    }
+
+    .skill-tag {
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid var(--border);
+      padding: 0.4rem 0.8rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      color: var(--text);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+      margin-top: 0.5rem;
+    }
+
+    .card {
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.15rem;
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.4rem;
+      color: var(--text);
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .card a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .card a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding-top: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">BCA (AI &amp; Data Science) • Track B: Data Science &amp; AI/ML</span>
+      <h1>Gurnoor Kaur</h1>
+      <p class="subtitle">
+        K.R. Mangalam University • Roll No: <strong>2601060069</strong> • Semester 1 Developer Portfolio
+      </p>
+      <div class="meta">
+        <span>📍 Delhi, India</span>
+        <span>✉️ 2601060069@krmu.edu.in</span>
+      </div>
+      <div class="links">
+        <a class="btn btn-primary" href="Portfolio/Resume.pdf" target="_blank">View Resume (PDF)</a>
+        <a class="btn" href="Portfolio/LEARNING_ROADMAP.md" target="_blank">6-Semester Roadmap</a>
+        <a class="btn" href="https://github.com/gurnoorkaur-sudo" target="_blank">GitHub Profile</a>
+        <a class="btn" href="https://www.linkedin.com/in/gurnoor-kaur-7b21162ba/" target="_blank">LinkedIn Profile</a>
+        <a class="btn" href="https://github.com/gurnoorkaur-sudo/DeveloperPortfolio" target="_blank">Repository</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>About This Portfolio</h2>
+      <p>
+        This repository brings together my foundational computer science work from Semester 1, including Linux system
+        diagnostics, Bash shell scripting, Python REST API data retrieval, Git/GitHub version control, career
+        documentation, and visual verification screenshots. My chosen specialisation track is
+        <strong>Data Science and Artificial Intelligence / Machine Learning (AI/ML)</strong>.
+      </p>
+    </section>
+
+    <section>
+      <h2>Technical Skills &amp; Tools</h2>
+      <div class="skills">
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">Linux &amp; Bash</span>
+        <span class="skill-tag">Git &amp; GitHub</span>
+        <span class="skill-tag">REST APIs &amp; JSON</span>
+        <span class="skill-tag">HTML &amp; CSS</span>
+        <span class="skill-tag">Markdown</span>
+        <span class="skill-tag">VS Code</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Repository Modules</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>🐧 Linux/</h3>
+          <p>System profiling and command output documentation (<code>system_profile.txt</code>, <code>commands_output.txt</code>).</p>
+          <a href="Linux/">Open Linux Folder →</a>
+        </div>
+
+        <div class="card">
+          <h3>⚙️ ShellScripts/</h3>
+          <p>Bash automation script (<code>sysinfo.sh</code>) and documentation.</p>
+          <a href="ShellScripts/">Open ShellScripts Folder →</a>
+        </div>
+
+        <div class="card">
+          <h3>🌐 API/</h3>
+          <p>Python script (<code>fetch_github.py</code>), API JSON response, and summary notes (<code>api_summary.md</code>).</p>
+          <a href="API/">Open API Folder →</a>
+        </div>
+
+        <div class="card">
+          <h3>📄 Portfolio/</h3>
+          <p>Technical resume (<code>Resume.pdf</code>) and six-semester learning plan (<code>LEARNING_ROADMAP.md</code>).</p>
+          <a href="Portfolio/">Open Portfolio Folder →</a>
+        </div>
+
+        <div class="card">
+          <h3>📸 Screenshots/</h3>
+          <p>Verification screenshots for GitHub, LinkedIn, Linux, API, and shell script work.</p>
+          <a href="Screenshots/">Open Screenshots Folder →</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Gurnoor Kaur • DeveloperPortfolio • K.R. Mangalam University</p>
+    </footer>
+  </div>
+</body>
+</html>
