@@ -1,6 +1,15 @@
-## Linux System & Command Logs (`Linux/`)
+# 🐧 Linux System & Command Logs (`Linux/`)
 
-- **`system_profile.md`**: Contains the hardware specification summary for the environment (13th Gen Intel Core i7-13620H processor, 11Gi memory, virtual/primary storage details, and Ubuntu on WSL2 with kernel `6.18.58.1-microsoft-standard-WSL2`), paired with binary conversions (`75` to binary and `110101` to decimal) and a concise explanation of why computers use binary.
-- **`commands_output.txt`**: Captures the terminal outputs from core inspection commands (`ls -la ~`, `ps aux | head -10`, `df -h`, and `free -h`) to document directory contents, running processes, disk usage, and memory status.
-```[cite: 1, 2, 4]
+## 📌 Overview
 
+This section documents my Semester 1 Linux command-line practice and full hardware/OS profiling performed on **Ubuntu 26.04.1 LTS (WSL2)** (`6.18.58.1-microsoft-standard-WSL2`).
+
+## 📂 Files Included
+
+| File | Description |
+| :--- | :--- |
+| 🖥️ `system_profile.txt` | Complete system report capturing date, user (`GURNOOR`), hostname, kernel (`uname -a`), OS details (`lsb_release -a`), CPU specs (`lscpu` — 13th Gen Intel Core i7-13620H), memory (`free -h`), disk usage (`df -h`), and system `uptime`. |
+| ⌨️ `commands_output.txt` | Terminal outputs from core filesystem, text search, permission, and process inspection commands (`pwd`, `ls -l`, `mkdir`, `touch`, `cat`, `cp`, `mv`, `grep`, `chmod`, `ps aux`). |
+```[cite: 4, 6, 40]
+
+---
