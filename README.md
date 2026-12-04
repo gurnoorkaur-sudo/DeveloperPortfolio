@@ -34,7 +34,7 @@ A first-semester computer science portfolio for **Gurnoor Kaur** 🎓. The four 
 Use a Linux terminal from the repository root 🐧. **Q1** has capture commands in the system profile. For **Q2**, use the commands below, and set the student name and roll number in your local shell for the report header.
 
 ```bash
-export STUDENT_NAME="Gurnoor Kaur" STUDENT_ROLL="Your roll number"
+export STUDENT_NAME="Gurnoor Kaur" STUDENT_ROLL="2601060069"
 ./ShellScripts/sysinfo.sh > ShellScripts/sysinfo_output.txt
 ./ShellScripts/backup.sh "$PWD"
 ```
